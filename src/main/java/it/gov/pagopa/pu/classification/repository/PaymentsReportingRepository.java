@@ -52,17 +52,14 @@ public interface PaymentsReportingRepository extends JpaRepository<PaymentsRepor
     "pr1.organizationId = :organizationId AND " +
     "pr1.iuv = :iuv AND " +
     "pr1.transferIndex = :transferIndex AND " +
-    "pr1.receiverOrganizationCode = :receiverOrganizationCode AND " +
     // Find duplicates
     "pr1.organizationId = pr2.organizationId AND " +
     "pr1.iuv = pr2.iuv AND " +
     "pr1.transferIndex = pr2.transferIndex AND " +
-    "pr1.receiverOrganizationCode = pr2.receiverOrganizationCode AND " +
     "pr1.amountPaidCents = pr2.amountPaidCents AND " +
     "pr1.paymentOutcomeCode != pr2.paymentOutcomeCode AND " +
     "pr1.deleted=false AND pr2.deleted=false")
-  List<PaymentsReporting> findDuplicates(Long organizationId, String iuv,
-                                         Integer transferIndex, String receiverOrganizationCode);
+  List<PaymentsReporting> findDuplicates(Long organizationId, String iuv, Integer transferIndex);
 
   @Query("SELECT pr1.flowDateTime FROM PaymentsReporting pr1 WHERE " +
     "pr1.organizationId = :organizationId AND " +
