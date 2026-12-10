@@ -42,7 +42,7 @@ public class DataEventsProducerService {
 
   public void notifyClassificationEvent(List<Classification> classifications, DataEventRequestDTO dataEventRequest) {
     notifyDataEvent(classifications.getFirst().getOrganizationId(),
-      ObjectUtils.defaultIfNull(classifications.getFirst().getIud(),"")+classifications.getFirst().getTransferIndex(), classifications, dataEventRequest, "classification");
+      ObjectUtils.getIfNull(classifications.getFirst().getIud(),"")+classifications.getFirst().getTransferIndex(), classifications, dataEventRequest, "classification");
   }
 
   public void notifyDataEvent(Long organizationId, String entityId, Object payload, DataEventRequestDTO dataEventRequest, String partitionKey) {
