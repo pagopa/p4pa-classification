@@ -80,7 +80,6 @@ val podamVersion = "8.0.2.RELEASE"
 val rhinoScriptVersion = "1.9.3"
 val springWolfAsyncApiVersion = "3.0.0"
 val springWolfUiAsyncApiVersion = "3.0.0"
-val commonsLang3Version = "3.22.0"
 
 // Downgrading in order to handle List of enums in SpringDataRest exposed queries (see https://github.com/spring-projects/spring-data-commons/issues/3502)
 val hibernateCoreVersion = "7.1.18.Final"
@@ -128,10 +127,7 @@ dependencies {
   }
   implementation("io.micrometer:micrometer-tracing-bridge-otel:$micrometerOtelBridgeVersion")
   implementation("io.micrometer:micrometer-registry-prometheus:$micrometerPrometheusVersion")
-  implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:$springDocOpenApiVersion") {
-    exclude(group = "org.apache.commons", module = "commons-lang3")
-  }
-  implementation("org.apache.commons:commons-lang3:$commonsLang3Version")
+  implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:$springDocOpenApiVersion")
   implementation("org.openapitools:jackson-databind-nullable:$openApiToolsVersion")
   implementation("org.bouncycastle:bcprov-jdk18on:$bouncycastleVersion")
   implementation("org.postgresql:postgresql:$postgresJdbcVersion")
