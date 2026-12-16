@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.classification.util.faker;
+package it.gov.pagopa.pu.classification.utils.faker;
 
 import it.gov.pagopa.pu.classification.dto.PaymentNotificationDTO;
 import it.gov.pagopa.pu.classification.dto.pii.PaymentNotificationPIIDTO;

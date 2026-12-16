@@ -87,7 +87,6 @@ val hibernateCoreVersion = "7.1.18.Final"
 val springCloudDepsVersion = "2026.0.0"
 
 // CVE Security dependencies
-val jackson2DatabindVersion = "2.22.3"
 val snappyJavaVersion = "1.1.10.9"
 val lz4JavaVersion = "1.11.4"
 
@@ -142,7 +141,6 @@ dependencies {
   implementation("org.mozilla:rhino-engine:$rhinoScriptVersion")
 
   // CVE Security dependencies
-  implementation("com.fasterxml.jackson.core:jackson-databind:$jackson2DatabindVersion")
   implementation("org.xerial.snappy:snappy-java:$snappyJavaVersion")
   implementation("at.yawk.lz4:lz4-java:$lz4JavaVersion")
 
@@ -360,6 +358,8 @@ tasks.register<GenerateTask>("openApiGenerateDEBTPOSITIONS") {
     )
   )
   library.set("resttemplate")
+
+  workerIsolation.set("process")
 }
 
 
@@ -399,6 +399,8 @@ tasks.register<GenerateTask>("openApiGeneratePROCESSEXECUTION") {
     )
   )
   library.set("resttemplate")
+
+  workerIsolation.set("process")
 }
 
 tasks.register<GenerateTask>("openApiGenerateORGANIZATION") {
@@ -432,6 +434,8 @@ tasks.register<GenerateTask>("openApiGenerateORGANIZATION") {
     )
   )
   library.set("resttemplate")
+
+  workerIsolation.set("process")
 }
 
 tasks.register<GenerateTask>("openApiGenerateWORKFLOWHUB") {
@@ -465,4 +469,6 @@ tasks.register<GenerateTask>("openApiGenerateWORKFLOWHUB") {
     )
   )
   library.set("resttemplate")
+
+  workerIsolation.set("process")
 }

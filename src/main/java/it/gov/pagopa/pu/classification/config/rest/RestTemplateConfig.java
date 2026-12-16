@@ -1,8 +1,8 @@
 package it.gov.pagopa.pu.classification.config.rest;
 
 import it.gov.pagopa.pu.classification.performancelogger.RestInvokePerformanceLogger;
-import it.gov.pagopa.pu.classification.util.HttpUtils;
-import it.gov.pagopa.pu.classification.util.SecurityUtils;
+import it.gov.pagopa.pu.classification.utils.HttpUtils;
+import it.gov.pagopa.pu.classification.utils.SecurityUtils;
 import jakarta.annotation.Nonnull;
 import lombok.extern.slf4j.Slf4j;
 import org.apache.hc.client5.http.ssl.DefaultClientTlsStrategy;

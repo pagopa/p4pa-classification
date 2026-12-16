@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.classification.util;
+package it.gov.pagopa.pu.classification.utils;
 
 import it.gov.pagopa.pu.classification.config.rest.HttpClientConfig;
 import org.apache.hc.client5.http.HttpRoute;

@@ -7,8 +7,8 @@ import it.gov.pagopa.pu.classification.exception.common.IllegalStateBusinessExce
 import it.gov.pagopa.pu.classification.exception.common.InvalidValueException;
 import it.gov.pagopa.pu.classification.model.AssessmentsRegistry;
 import it.gov.pagopa.pu.classification.repository.AssessmentsRegistryRepository;
-import it.gov.pagopa.pu.classification.util.Constants;
-import it.gov.pagopa.pu.classification.util.ErrorCodeConstants;
+import it.gov.pagopa.pu.classification.utils.Constants;
+import it.gov.pagopa.pu.classification.utils.ErrorCodeConstants;
 import it.veneto.regione.schemas._2012.pagamenti.ente.*;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.annotation.Lazy;

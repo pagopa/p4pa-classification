@@ -6,8 +6,8 @@ import it.gov.pagopa.pu.classification.connector.debtposition.ReceiptService;
 import it.gov.pagopa.pu.classification.connector.debtposition.TransferService;
 import it.gov.pagopa.pu.classification.dto.BuildAssessmentsDetailParamsDTO;
 import it.gov.pagopa.pu.classification.dto.generated.CreateAssessmentsDetail;
-import it.gov.pagopa.pu.classification.exception.custom.InvalidRequestBodyException;
 import it.gov.pagopa.pu.classification.exception.common.NotFoundException;
+import it.gov.pagopa.pu.classification.exception.custom.InvalidRequestBodyException;
 import it.gov.pagopa.pu.classification.model.Assessments;
 import it.gov.pagopa.pu.classification.model.AssessmentsDetail;
 import it.gov.pagopa.pu.classification.model.AssessmentsRegistry;
@@ -15,14 +15,13 @@ import it.gov.pagopa.pu.classification.repository.AssessmentsDetailRepository;
 import it.gov.pagopa.pu.classification.repository.AssessmentsRegistryRepository;
 import it.gov.pagopa.pu.classification.repository.AssessmentsRepository;
 import it.gov.pagopa.pu.classification.service.BalanceMarshallingService;
-import it.gov.pagopa.pu.classification.util.Constants;
-import it.gov.pagopa.pu.classification.util.ErrorCodeConstants;
-import it.gov.pagopa.pu.classification.util.Utilities;
+import it.gov.pagopa.pu.classification.utils.Constants;
+import it.gov.pagopa.pu.classification.utils.ErrorCodeConstants;
+import it.gov.pagopa.pu.classification.utils.Utilities;
 import it.gov.pagopa.pu.debtpositions.dto.generated.*;
 import it.veneto.regione.schemas._2012.pagamenti.ente.Bilancio;
 import it.veneto.regione.schemas._2012.pagamenti.ente.CtCapitolo;
 import jakarta.transaction.Transactional;
-import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.annotation.Lazy;
 import org.springframework.stereotype.Service;
 import org.springframework.util.CollectionUtils;
@@ -33,7 +32,6 @@ import java.util.List;
 import java.util.Optional;
 
 @Lazy
-@Slf4j
 @Service
 public class AssessmentsDetailServiceImpl implements AssessmentsDetailService {
 

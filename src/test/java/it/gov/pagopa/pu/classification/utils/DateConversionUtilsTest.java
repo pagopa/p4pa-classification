@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.classification.util;
+package it.gov.pagopa.pu.classification.utils;
 
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;

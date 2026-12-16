@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.classification.util.faker;
+package it.gov.pagopa.pu.classification.utils.faker;
 
 import it.gov.pagopa.pu.debtpositions.dto.generated.InstallmentNoPII;
 import it.gov.pagopa.pu.debtpositions.dto.generated.InstallmentStatus;

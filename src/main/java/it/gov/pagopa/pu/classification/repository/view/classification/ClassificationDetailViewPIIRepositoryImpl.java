@@ -4,7 +4,7 @@ import it.gov.pagopa.pu.classification.dto.ClassificationDetailViewDTO;
 import it.gov.pagopa.pu.classification.exception.common.NotFoundException;
 import it.gov.pagopa.pu.classification.mapper.pii.view.ClassificationDetailViewPIIMapper;
 import it.gov.pagopa.pu.classification.model.view.classification.ClassificationDetailViewNoPII;
-import it.gov.pagopa.pu.classification.util.ErrorCodeConstants;
+import it.gov.pagopa.pu.classification.utils.ErrorCodeConstants;
 import org.springframework.stereotype.Service;
 
 @Service

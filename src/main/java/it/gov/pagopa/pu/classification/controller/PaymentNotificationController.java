@@ -3,7 +3,7 @@ package it.gov.pagopa.pu.classification.controller;
 import it.gov.pagopa.pu.classification.controller.generated.PaymentNotificationApi;
 import it.gov.pagopa.pu.classification.dto.PaymentNotificationDTO;
 import it.gov.pagopa.pu.classification.service.PaymentNotificationService;
-import it.gov.pagopa.pu.classification.util.SecurityUtils;
+import it.gov.pagopa.pu.classification.utils.SecurityUtils;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.RestController;
