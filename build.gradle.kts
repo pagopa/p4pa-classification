@@ -81,9 +81,6 @@ val rhinoScriptVersion = "1.9.3"
 val springWolfAsyncApiVersion = "3.0.0"
 val springWolfUiAsyncApiVersion = "3.0.0"
 
-// Downgrading in order to handle List of enums in SpringDataRest exposed queries (see https://github.com/spring-projects/spring-data-commons/issues/3502)
-val hibernateCoreVersion = "7.1.18.Final"
-
 val springCloudDepsVersion = "2026.0.0"
 
 // CVE Security dependencies
@@ -104,7 +101,6 @@ dependencies {
   implementation("org.springframework.boot:spring-boot-starter-actuator")
   implementation("org.springframework.boot:spring-boot-starter-hateoas")
   implementation("org.springframework.boot:spring-boot-starter-data-rest")
-  implementation("org.hibernate.orm:hibernate-core:$hibernateCoreVersion")
   implementation("org.springframework.boot:spring-boot-starter-cache")
   implementation("com.github.ben-manes.caffeine:caffeine:$caffeineVersion")
   implementation("org.springframework.boot:spring-boot-starter-data-jpa") {
