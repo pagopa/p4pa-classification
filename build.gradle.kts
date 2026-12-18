@@ -353,7 +353,7 @@ tasks.register<GenerateTask>("openApiGenerateDEBTPOSITIONS") {
       "additionalModelTypeAnnotations" to "@lombok.SuperBuilder(toBuilder = true)"
     )
   )
-  library.set("resttemplate")
+  library.set("restclient")
 
   workerIsolation.set("process")
 }
@@ -394,7 +394,7 @@ tasks.register<GenerateTask>("openApiGeneratePROCESSEXECUTION") {
       "additionalModelTypeAnnotations" to "@lombok.SuperBuilder(toBuilder = true)"
     )
   )
-  library.set("resttemplate")
+  library.set("restclient")
 
   workerIsolation.set("process")
 }
@@ -429,7 +429,7 @@ tasks.register<GenerateTask>("openApiGenerateORGANIZATION") {
       "additionalModelTypeAnnotations" to "@lombok.SuperBuilder(toBuilder = true)"
     )
   )
-  library.set("resttemplate")
+  library.set("restclient")
 
   workerIsolation.set("process")
 }
@@ -464,7 +464,7 @@ tasks.register<GenerateTask>("openApiGenerateWORKFLOWHUB") {
       "additionalModelTypeAnnotations" to "@lombok.SuperBuilder(toBuilder = true)"
     )
   )
-  library.set("resttemplate")
+  library.set("restclient")
 
   workerIsolation.set("process")
 }
