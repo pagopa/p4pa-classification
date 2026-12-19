@@ -4,7 +4,7 @@ import it.gov.pagopa.pu.classification.controller.generated.AssessmentsDetailApi
 import it.gov.pagopa.pu.classification.dto.generated.CreateAssessmentsDetail;
 import it.gov.pagopa.pu.classification.model.AssessmentsDetail;
 import it.gov.pagopa.pu.classification.service.assessments.AssessmentsDetailService;
-import it.gov.pagopa.pu.classification.util.SecurityUtils;
+import it.gov.pagopa.pu.classification.utils.SecurityUtils;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.RestController;

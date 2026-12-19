@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.classification.util;
+package it.gov.pagopa.pu.classification.utils;
 
 import java.time.ZoneId;
 import java.util.TimeZone;

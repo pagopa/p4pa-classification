@@ -4,7 +4,7 @@ import it.gov.pagopa.pu.classification.dto.FullClassificationViewDTO;
 import it.gov.pagopa.pu.classification.dto.generated.PagedFullClassificationView;
 import it.gov.pagopa.pu.classification.mapper.pii.view.FullClassificationViewPIIMapper;
 import it.gov.pagopa.pu.classification.model.view.classification.FullClassificationViewNoPII;
-import it.gov.pagopa.pu.classification.util.TestUtils;
+import it.gov.pagopa.pu.classification.utils.TestUtils;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.classification.config;
 
 import it.gov.pagopa.pu.classification.model.BaseEntity;
-import it.gov.pagopa.pu.classification.util.Utilities;
+import it.gov.pagopa.pu.classification.utils.Utilities;
 import jakarta.persistence.PrePersist;
 import jakarta.persistence.PreUpdate;
 

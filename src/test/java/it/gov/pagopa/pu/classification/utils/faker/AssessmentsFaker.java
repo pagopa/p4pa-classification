@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.classification.util.faker;
+package it.gov.pagopa.pu.classification.utils.faker;
 
 import it.gov.pagopa.pu.classification.enums.AssessmentStatus;
 import it.gov.pagopa.pu.classification.model.Assessments;
