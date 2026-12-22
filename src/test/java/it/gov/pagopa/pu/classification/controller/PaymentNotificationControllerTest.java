@@ -2,7 +2,7 @@ package it.gov.pagopa.pu.classification.controller;
 
 import it.gov.pagopa.pu.classification.dto.PaymentNotificationDTO;
 import it.gov.pagopa.pu.classification.service.PaymentNotificationService;
-import it.gov.pagopa.pu.classification.util.SecurityUtilsTest;
+import it.gov.pagopa.pu.classification.utils.SecurityUtilsTest;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

@@ -1,13 +1,12 @@
 package it.gov.pagopa.pu.classification.service;
 
 import it.gov.pagopa.pu.classification.exception.common.InvalidValueException;
-import it.gov.pagopa.pu.classification.util.ErrorCodeConstants;
-import it.gov.pagopa.pu.classification.util.Utilities;
-import it.veneto.regione.schemas._2012.pagamenti.ente.CtAccertamento;
+import it.gov.pagopa.pu.classification.utils.ErrorCodeConstants;
+import it.gov.pagopa.pu.classification.utils.Utilities;
 import it.veneto.regione.schemas._2012.pagamenti.ente.Bilancio;
+import it.veneto.regione.schemas._2012.pagamenti.ente.CtAccertamento;
 import jakarta.xml.bind.JAXBContext;
 import jakarta.xml.bind.JAXBException;
-import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Lazy;
 import org.springframework.core.io.Resource;
@@ -22,7 +21,6 @@ import java.math.BigDecimal;
 
 @Lazy
 @Component
-@Slf4j
 public class BalanceMarshallingService {
   private final JAXBContext jaxbContext;
   private final Schema schema;

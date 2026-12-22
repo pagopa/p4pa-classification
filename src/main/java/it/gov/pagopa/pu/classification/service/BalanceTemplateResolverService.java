@@ -4,8 +4,8 @@ import it.gov.pagopa.pu.classification.dto.generated.CalculateAmountBalanceReque
 import it.gov.pagopa.pu.classification.dto.generated.DebtPositionTypeOrgBalanceCostDTO;
 import it.gov.pagopa.pu.classification.enums.BalanceDefaultAmountType;
 import it.gov.pagopa.pu.classification.exception.common.InvalidValueException;
-import it.gov.pagopa.pu.classification.util.ErrorCodeConstants;
-import it.gov.pagopa.pu.classification.util.Utilities;
+import it.gov.pagopa.pu.classification.utils.ErrorCodeConstants;
+import it.gov.pagopa.pu.classification.utils.Utilities;
 import it.veneto.regione.schemas._2012.pagamenti.ente.*;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
@@ -16,7 +16,7 @@ import javax.script.ScriptEngineManager;
 import javax.script.ScriptException;
 import java.math.BigDecimal;
 
-import static it.gov.pagopa.pu.classification.util.Constants.DEFAULT_SEND_DPTOBC_CODE;
+import static it.gov.pagopa.pu.classification.utils.Constants.DEFAULT_SEND_DPTOBC_CODE;
 
 @Service
 @Slf4j

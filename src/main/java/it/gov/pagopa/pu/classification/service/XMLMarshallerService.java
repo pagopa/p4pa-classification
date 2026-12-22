@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.classification.service;
 
 import it.gov.pagopa.pu.classification.exception.common.InvalidValueException;
-import it.gov.pagopa.pu.classification.util.ErrorCodeConstants;
+import it.gov.pagopa.pu.classification.utils.ErrorCodeConstants;
 import jakarta.xml.bind.JAXBContext;
 import jakarta.xml.bind.JAXBElement;
 import jakarta.xml.bind.Marshaller;

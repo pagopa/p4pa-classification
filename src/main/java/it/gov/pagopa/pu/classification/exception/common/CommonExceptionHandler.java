@@ -4,7 +4,7 @@ import it.gov.pagopa.pu.classification.dto.generated.ClassificationErrorDTO;
 import it.gov.pagopa.pu.classification.dto.generated.ErrorFieldDTO;
 import it.gov.pagopa.pu.classification.exception.transcoder.ExceptionMessageTranscoded;
 import it.gov.pagopa.pu.classification.exception.transcoder.ExceptionMessageTranscoderService;
-import it.gov.pagopa.pu.classification.util.Utilities;
+import it.gov.pagopa.pu.classification.utils.Utilities;
 import jakarta.persistence.RollbackException;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

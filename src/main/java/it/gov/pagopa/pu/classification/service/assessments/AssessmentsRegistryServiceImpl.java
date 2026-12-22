@@ -8,9 +8,9 @@ import it.gov.pagopa.pu.classification.exception.custom.InvalidRequestBodyExcept
 import it.gov.pagopa.pu.classification.model.AssessmentsRegistry;
 import it.gov.pagopa.pu.classification.repository.AssessmentsRegistryRepository;
 import it.gov.pagopa.pu.classification.service.BalanceMarshallingService;
-import it.gov.pagopa.pu.classification.util.ErrorCodeConstants;
-import it.gov.pagopa.pu.classification.util.SecurityUtils;
-import it.gov.pagopa.pu.classification.util.Utilities;
+import it.gov.pagopa.pu.classification.utils.ErrorCodeConstants;
+import it.gov.pagopa.pu.classification.utils.SecurityUtils;
+import it.gov.pagopa.pu.classification.utils.Utilities;
 import it.gov.pagopa.pu.debtpositions.dto.generated.*;
 import it.veneto.regione.schemas._2012.pagamenti.ente.Bilancio;
 import it.veneto.regione.schemas._2012.pagamenti.ente.CtCapitolo;
@@ -23,7 +23,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 
-import static it.gov.pagopa.pu.classification.util.Constants.DEFAULT_SEND_DPTOBC_CODE;
+import static it.gov.pagopa.pu.classification.utils.Constants.DEFAULT_SEND_DPTOBC_CODE;
 
 @Service
 public class AssessmentsRegistryServiceImpl implements AssessmentsRegistryService{

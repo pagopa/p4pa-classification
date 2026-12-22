@@ -5,7 +5,7 @@ import it.gov.pagopa.pu.classification.dto.generated.PagedClassificationView;
 import it.gov.pagopa.pu.classification.exception.custom.ExportTooManyRecordsException;
 import it.gov.pagopa.pu.classification.mapper.pages.PagedClassificationViewMapper;
 import it.gov.pagopa.pu.classification.model.view.classification.ClassificationViewNoPII;
-import it.gov.pagopa.pu.classification.util.TestUtils;
+import it.gov.pagopa.pu.classification.utils.TestUtils;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

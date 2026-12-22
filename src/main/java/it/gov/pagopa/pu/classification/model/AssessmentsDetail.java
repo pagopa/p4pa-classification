@@ -49,6 +49,7 @@ public class AssessmentsDetail extends BaseEntity implements Serializable {
   @NotNull
   private Long amountCents;
   @NotNull
+  @Builder.Default
   private boolean amountSubmitted = true;
   private Long receiptId;
   @Enumerated(EnumType.STRING)

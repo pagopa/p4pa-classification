@@ -2,7 +2,7 @@ package it.gov.pagopa.pu.classification.model.listeners;
 
 import it.gov.pagopa.pu.classification.connector.workflowhub.service.ClassificationWorkflowService;
 import it.gov.pagopa.pu.classification.model.AssessmentsDetail;
-import it.gov.pagopa.pu.classification.util.SecurityUtils;
+import it.gov.pagopa.pu.classification.utils.SecurityUtils;
 import jakarta.persistence.PostPersist;
 import jakarta.persistence.PostUpdate;
 import org.springframework.context.annotation.Lazy;

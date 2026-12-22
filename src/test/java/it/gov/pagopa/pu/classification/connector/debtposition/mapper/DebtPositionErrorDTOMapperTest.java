@@ -3,7 +3,7 @@ package it.gov.pagopa.pu.classification.connector.debtposition.mapper;
 import it.gov.pagopa.pu.debtpositions.dto.generated.DebtPositionErrorDTO;
 import it.gov.pagopa.pu.classification.config.rest.PuErrorDTO;
 import it.gov.pagopa.pu.classification.dto.generated.ErrorFieldDTO;
-import it.gov.pagopa.pu.classification.util.TestUtils;
+import it.gov.pagopa.pu.classification.utils.TestUtils;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
