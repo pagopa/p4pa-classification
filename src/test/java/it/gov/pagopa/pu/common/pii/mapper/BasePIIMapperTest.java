@@ -1,6 +1,6 @@
 package it.gov.pagopa.pu.common.pii.mapper;
 
-import it.gov.pagopa.pu.classification.util.TestUtils;
+import it.gov.pagopa.pu.classification.utils.TestUtils;
 import it.gov.pagopa.pu.common.pii.citizen.service.PersonalDataService;
 import it.gov.pagopa.pu.common.pii.dto.FullPIIDTO;
 import it.gov.pagopa.pu.common.pii.dto.NoPIIDTO;

@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.classification.connector.debtposition.client;
 
 import it.gov.pagopa.pu.classification.connector.debtposition.config.DebtPositionApisHolder;
-import it.gov.pagopa.pu.classification.util.TestUtils;
+import it.gov.pagopa.pu.classification.utils.TestUtils;
 import it.gov.pagopa.pu.debtpositions.client.generated.InstallmentNoPiiSearchControllerApi;
 import it.gov.pagopa.pu.debtpositions.dto.generated.CollectionModelInstallmentNoPII;
 import it.gov.pagopa.pu.debtpositions.dto.generated.CollectionModelInstallmentNoPIIEmbedded;

@@ -3,7 +3,7 @@ package it.gov.pagopa.pu.classification.mapper.pii.view;
 import it.gov.pagopa.pu.classification.dto.ClassificationViewDTO;
 import it.gov.pagopa.pu.classification.dto.pii.ReceiptPIIDTO;
 import it.gov.pagopa.pu.classification.model.view.classification.ClassificationViewNoPII;
-import it.gov.pagopa.pu.classification.util.TestUtils;
+import it.gov.pagopa.pu.classification.utils.TestUtils;
 import it.gov.pagopa.pu.common.pii.mapper.BasePIIMapperTest;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

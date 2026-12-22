@@ -15,9 +15,9 @@ import org.mockito.Mockito;
 import org.mockito.junit.jupiter.MockitoExtension;
 import org.springframework.data.util.Pair;
 
-import static it.gov.pagopa.pu.classification.util.TestUtils.checkNotNullFields;
-import static it.gov.pagopa.pu.classification.util.TestUtils.reflectionEqualsByName;
-import static it.gov.pagopa.pu.classification.util.faker.PaymentNotificationFaker.*;
+import static it.gov.pagopa.pu.classification.utils.TestUtils.checkNotNullFields;
+import static it.gov.pagopa.pu.classification.utils.TestUtils.reflectionEqualsByName;
+import static it.gov.pagopa.pu.classification.utils.faker.PaymentNotificationFaker.*;
 
 @ExtendWith(MockitoExtension.class)
 class PaymentNotificationPIIMapperTest extends BasePIIMapperTest<PaymentNotificationDTO, PaymentNotificationNoPII, PaymentNotificationPIIDTO> {

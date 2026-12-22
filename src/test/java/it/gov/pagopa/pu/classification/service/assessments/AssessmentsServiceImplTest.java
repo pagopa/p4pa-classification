@@ -12,7 +12,7 @@ import it.gov.pagopa.pu.classification.exception.custom.AssessmentConflictExcept
 import it.gov.pagopa.pu.classification.mapper.pages.PagedAssessmentsViewMapper;
 import it.gov.pagopa.pu.classification.model.Assessments;
 import it.gov.pagopa.pu.classification.repository.AssessmentsRepository;
-import it.gov.pagopa.pu.classification.util.faker.InstallmentNoPIIFaker;
+import it.gov.pagopa.pu.classification.utils.faker.InstallmentNoPIIFaker;
 import it.gov.pagopa.pu.debtpositions.dto.generated.DebtPositionTypeOrg;
 import it.gov.pagopa.pu.debtpositions.dto.generated.InstallmentNoPII;
 import it.gov.pagopa.pu.debtpositions.dto.generated.ReceiptNoPII;

@@ -1,6 +1,6 @@
 package it.gov.pagopa.pu.classification.config;
 
-import it.gov.pagopa.pu.classification.util.Utilities;
+import it.gov.pagopa.pu.classification.utils.Utilities;
 import jakarta.annotation.Nonnull;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

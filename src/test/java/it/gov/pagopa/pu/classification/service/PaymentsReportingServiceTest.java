@@ -2,7 +2,7 @@ package it.gov.pagopa.pu.classification.service;
 
 import it.gov.pagopa.pu.classification.model.PaymentsReporting;
 import it.gov.pagopa.pu.classification.repository.PaymentsReportingRepository;
-import it.gov.pagopa.pu.classification.util.TestUtils;
+import it.gov.pagopa.pu.classification.utils.TestUtils;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;

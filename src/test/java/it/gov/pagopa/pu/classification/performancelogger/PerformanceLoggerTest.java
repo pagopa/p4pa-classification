@@ -2,7 +2,7 @@ package it.gov.pagopa.pu.classification.performancelogger;
 
 import ch.qos.logback.classic.LoggerContext;
 import ch.qos.logback.classic.spi.ILoggingEvent;
-import it.gov.pagopa.pu.classification.util.MemoryAppender;
+import it.gov.pagopa.pu.classification.utils.MemoryAppender;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

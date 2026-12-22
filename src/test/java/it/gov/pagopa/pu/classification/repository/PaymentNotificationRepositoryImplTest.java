@@ -15,8 +15,8 @@ import org.mockito.Mockito;
 import org.mockito.junit.jupiter.MockitoExtension;
 import org.springframework.test.context.junit.jupiter.SpringExtension;
 
-import static it.gov.pagopa.pu.classification.util.faker.PaymentNotificationFaker.buildPaymentNotification;
-import static it.gov.pagopa.pu.classification.util.faker.PaymentNotificationFaker.buildPaymentNotificationNoPII;
+import static it.gov.pagopa.pu.classification.utils.faker.PaymentNotificationFaker.buildPaymentNotification;
+import static it.gov.pagopa.pu.classification.utils.faker.PaymentNotificationFaker.buildPaymentNotificationNoPII;
 
 @ExtendWith({SpringExtension.class, MockitoExtension.class})
 class PaymentNotificationRepositoryImplTest {

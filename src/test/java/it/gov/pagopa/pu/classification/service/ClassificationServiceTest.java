@@ -23,7 +23,7 @@ import it.gov.pagopa.pu.classification.repository.view.classification.Classifica
 import it.gov.pagopa.pu.classification.repository.view.classification.ClassificationPaidInstallmentsViewRepository;
 import it.gov.pagopa.pu.classification.repository.view.classification.ClassificationViewPIIRepository;
 import it.gov.pagopa.pu.classification.repository.view.classification.FullClassificationViewPIIRepository;
-import it.gov.pagopa.pu.classification.util.TestUtils;
+import it.gov.pagopa.pu.classification.utils.TestUtils;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.classification.config;
 
-import it.gov.pagopa.pu.classification.util.SecurityUtils;
-import it.gov.pagopa.pu.classification.util.SecurityUtilsTest;
+import it.gov.pagopa.pu.classification.utils.SecurityUtils;
+import it.gov.pagopa.pu.classification.utils.SecurityUtilsTest;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;

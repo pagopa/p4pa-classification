@@ -3,7 +3,7 @@ package it.gov.pagopa.pu.classification.controller;
 import it.gov.pagopa.pu.classification.dto.generated.CreateAssessmentsDetail;
 import it.gov.pagopa.pu.classification.model.AssessmentsDetail;
 import it.gov.pagopa.pu.classification.service.assessments.AssessmentsDetailService;
-import it.gov.pagopa.pu.classification.util.SecurityUtilsTest;
+import it.gov.pagopa.pu.classification.utils.SecurityUtilsTest;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
